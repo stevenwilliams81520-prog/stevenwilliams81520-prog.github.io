@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canvas Kit support</title>
+<style>
+:root{--bg:#ECEEE9;--surface:#FAFBF8;--ink:#27303A;--muted:#5B6570;--line:#CBD0C8;--accent:#2B3FA6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#171C22;--surface:#212830;--ink:#E6E9E3;--muted:#A0AAB3;--line:#3A444E;--accent:#93A2FF;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:32px max(16px,env(safe-area-inset-left,0px)) 56px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.mark{position:relative;width:44px;height:34px;flex:none}
+.mark i{position:absolute;width:24px;height:22px;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;mix-blend-mode:multiply}
+@media (prefers-color-scheme:dark){.mark i{mix-blend-mode:screen}}
+.mark i:nth-child(1){left:0;top:4px;background:#2B3FA6}.mark i:nth-child(2){left:12px;top:0;background:#E9A800}.mark i:nth-child(3){left:19px;top:10px;background:#C8102E}
+h1{font-size:2.1rem;line-height:1.1;margin:0}
+h2{font-size:1.3rem;margin:32px 0 8px}
+p,ul,ol{margin:0 0 12px}li{margin-bottom:6px}
+a{color:var(--accent)}
+nav{margin:4px 0 24px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Canvas Kit</strong></div>
+<nav><a href="./">Support</a> &nbsp;|&nbsp; <a href="privacy.html">Privacy policy</a></nav>
+<h1>Canvas Kit support</h1>
+<p>Canvas Kit was called Palette Pal before version 1.0.1.</p>
+<p>Canvas Kit turns a photo into a paint-by-numbers pattern, helps you trace it onto your canvas with your iPhone's camera, and works out how to mix each colour from the paints you own.</p>
+<h2>Getting started</h2>
+<ol>
+<li><strong>Picture:</strong> choose a photo, pick the number of colours, detail and edges, then tap Make pattern.</li>
+<li><strong>Paints:</strong> add the paints you own, from a paint range or by typing a HEX or RGB colour, or read a swatch with the camera.</li>
+<li><strong>Mix:</strong> pick a colour from your pattern, or any colour you like, to see the percentages of each paint to mix.</li>
+<li><strong>Trace:</strong> start the camera, line the pattern up with your canvas, lock it, then zoom in and paint along the lines.</li>
+</ol>
+<h2>Tips</h2>
+<ul>
+<li>For the truest camera colour readings, use daylight, and set white from a piece of plain paper first.</li>
+<li>Mixes are predictions, so treat them as a starting point. Start with the lightest paint and add stronger colours a little at a time.</li>
+<li>Paint range colours are close matches, not official manufacturer values. For best results, read your own dried swatch with the camera.</li>
+</ul>
+<h2>Remove ads</h2>
+<p>Tap <strong>Remove ads</strong> at the top of the app for a one-off payment that removes the adverts for good. If you've bought it before, on this or another iPhone, tap <strong>Remove ads</strong>, then <strong>Restore purchase</strong>. Make sure you're signed in with the same Apple Account you bought it with.</p>
+<h2>The camera won't start</h2>
+<p>Open the Settings app, scroll to Canvas Kit and turn on Camera.</p>
+<h2>Contact</h2>
+<p>To report a problem or suggest a feature, <a href="https://github.com/stevenwilliams81520-prog/Palette-Pal/issues">open an issue on GitHub</a>.</p>
+<p>Privacy: see the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+</body>
+</html>
